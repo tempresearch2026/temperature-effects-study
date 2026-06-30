@@ -1,0 +1,144 @@
+{
+  "analysis_date": "2026-04-22T22:03:25.771873",
+  "data_info": {
+    "total_samples": 185721,
+    "train_samples": 148576,
+    "test_samples": 37145,
+    "features": [
+      "terminal_voltage",
+      "terminal_current",
+      "temperature",
+      "time",
+      "cycle"
+    ],
+    "soh_range": [
+      55.8487250866574,
+      97.71324324412089
+    ]
+  },
+  "best_model": {
+    "name": "XGBoost",
+    "type": "XGBRegressor",
+    "metrics": {
+      "MAE": 0.7468387265114996,
+      "RMSE": 1.249885562631307,
+      "R2": 0.9830851585760743,
+      "MAPE": 0.9469647811980616,
+      "SMAPE": 0.9483549166325248,
+      "Correlation": 0.9915875579357715,
+      "Max_Absolute_Error": 16.815018988828854,
+      "Max_Percentage_Error": 27.252920258847723,
+      "n_samples": 37145,
+      "time": 2.4384994506835938
+    }
+  },
+  "all_models": {
+    "XGBoost": {
+      "MAE": 0.7468387265114996,
+      "RMSE": 1.249885562631307,
+      "R2": 0.9830851585760743,
+      "MAPE": 0.9469647811980616,
+      "SMAPE": 0.9483549166325248,
+      "Correlation": 0.9915875579357715,
+      "Max_Absolute_Error": 16.815018988828854,
+      "Max_Percentage_Error": 27.252920258847723,
+      "n_samples": 37145,
+      "time": 2.4384994506835938
+    },
+    "LightGBM": {
+      "MAE": 0.8109593472155547,
+      "RMSE": 1.3130227214543415,
+      "R2": 0.9813331124846042,
+      "MAPE": 1.0276836260511373,
+      "SMAPE": 1.0291691004642975,
+      "Correlation": 0.990737300714725,
+      "Max_Absolute_Error": 16.593492821870427,
+      "Max_Percentage_Error": 19.983775572222175,
+      "n_samples": 37145,
+      "time": 2.0272343158721924
+    },
+    "HistGradientBoosting": {
+      "MAE": 0.844754896954555,
+      "RMSE": 1.4179687580878084,
+      "R2": 0.9782298835609917,
+      "MAPE": 1.0678467223803638,
+      "SMAPE": 1.070486921048743,
+      "Correlation": 0.9890943114752587,
+      "Max_Absolute_Error": 17.823926552953722,
+      "Max_Percentage_Error": 21.453125500150154,
+      "n_samples": 37145,
+      "time": 0.6654112339019775
+    },
+    "GradientBoosting": {
+      "MAE": 1.2567883365312011,
+      "RMSE": 2.10849170365245,
+      "R2": 0.9518638645500226,
+      "MAPE": 1.6063162157603401,
+      "SMAPE": 1.6098749941547932,
+      "Correlation": 0.9758756496817663,
+      "Max_Absolute_Error": 17.314826146899833,
+      "Max_Percentage_Error": 29.12271185668242,
+      "n_samples": 37145,
+      "time": 35.47835993766785
+    },
+    "RandomForest": {
+      "MAE": 1.0586094012510159,
+      "RMSE": 2.4240759713348594,
+      "R2": 0.9363761594892676,
+      "MAPE": 1.3989002046458705,
+      "SMAPE": 1.4012236606320954,
+      "Correlation": 0.9677433866519991,
+      "Max_Absolute_Error": 27.655819143376497,
+      "Max_Percentage_Error": 48.016832497092956,
+      "n_samples": 37145,
+      "time": 6.875003337860107
+    },
+    "ElasticNet": {
+      "MAE": 5.7677837319568575,
+      "RMSE": 7.057363029129815,
+      "R2": 0.460722446960543,
+      "MAPE": 7.65792127598469,
+      "SMAPE": 7.502353875730735,
+      "Correlation": 0.6864792083732161,
+      "Max_Absolute_Error": 32.73054091132333,
+      "Max_Percentage_Error": 41.581452438329144,
+      "n_samples": 37145,
+      "time": 0.04828214645385742
+    },
+    "Lasso": {
+      "MAE": 5.340576107672046,
+      "RMSE": 6.716107330899823,
+      "R2": 0.5116145875391742,
+      "MAPE": 7.081414023948645,
+      "SMAPE": 6.982593843526535,
+      "Correlation": 0.7162841302820134,
+      "Max_Absolute_Error": 38.63970521405102,
+      "Max_Percentage_Error": 48.804295234183876,
+      "n_samples": 37145,
+      "time": 0.09062385559082031
+    }
+  },
+  "domain_gap_metrics": {
+    "Performance_Gap_%": 0.7972390245316427,
+    "Negative_Transfer_Risk_%": 296.78906750200224
+  },
+  "overfitting_threshold_ratio": 0.2,
+  "transfer_hyperparameters": {
+    "feature_selection_tau": 0.7,
+    "weighting_sigma": 1.0,
+    "relational_epsilon": 1e-06,
+    "ensemble_seeds": [
+      42,
+      123,
+      456,
+      789,
+      101112
+    ],
+    "pseudo_labeling_alpha": 0.7,
+    "progressive_lr_factors": [
+      0.5,
+      0.3,
+      0.2
+    ]
+  }
+}

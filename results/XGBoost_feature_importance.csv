@@ -1,0 +1,6 @@
+feature,importance_raw,importance_normalized,rank
+cycle,0.49048156,0.49048156,1
+time,0.18238468,0.18238468,2
+terminal_current,0.15656716,0.15656716,3
+terminal_voltage,0.12976679,0.12976679,4
+temperature,0.040799763,0.040799763,5
